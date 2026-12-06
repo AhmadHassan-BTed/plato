@@ -65,7 +65,6 @@ def test_int4_processor_pipeline_roundtrip():
     assert torch.mean((restored["weight"] - state["weight"]) ** 2).item() < 0.05
 
 
-
 def test_structured_pruning_zeroes_all_channels():
     """Structured pruning with amount=1 should prune every structured channel."""
     torch.manual_seed(0)
